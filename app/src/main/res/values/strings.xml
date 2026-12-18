@@ -1,0 +1,393 @@
+<resources>
+    <string name="app_name">Dhuran Calculator</string>
+
+    <!-- App title (EN / HI) -->
+    <string name="title_app_en">Dhuran Calculator</string>
+    <string name="title_app_hi">धुरन कैलकुलेटर</string>
+
+    <!-- Bottom navigation tabs -->
+    <string name="tab_calculator_en">Calculator</string>
+    <string name="tab_calculator_hi">कैलकुलेटर</string>
+    <string name="tab_tools_en">Tools</string>
+    <string name="tab_tools_hi">टूल्स</string>
+    <string name="tab_history_en">History</string>
+    <string name="tab_history_hi">इतिहास</string>
+    <string name="tab_settings_en">Settings</string>
+    <string name="tab_settings_hi">सेटिंग्स</string>
+
+    <!-- Top bar toggles -->
+    <string name="toggle_lang_en">EN</string>
+    <string name="toggle_lang_hi">हिं</string>
+    <string name="cd_toggle_language">Switch between English and Hindi</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+
+    <!-- Calculator modes -->
+    <string name="mode_basic_en">Basic</string>
+    <string name="mode_basic_hi">साधारण</string>
+    <string name="mode_scientific_en">Scientific</string>
+    <string name="mode_scientific_hi">वैज्ञानिक</string>
+    <string name="angle_deg_en">DEG</string>
+    <string name="angle_deg_hi">डिग्री</string>
+    <string name="angle_rad_en">RAD</string>
+    <string name="angle_rad_hi">रेडियन</string>
+
+    <!-- Display & Copy -->
+    <string name="tap_to_copy_en">Tap result to copy</string>
+    <string name="tap_to_copy_hi">कॉपी करने के लिए परिणाम टैप करें</string>
+    <string name="copied_en">Copied</string>
+    <string name="copied_hi">कॉपी हो गया</string>
+    <string name="copy_en">Copy</string>
+    <string name="copy_hi">कॉपी</string>
+    <string name="error_divide_zero_en">Cannot divide by zero</string>
+    <string name="error_divide_zero_hi">शून्य से भाग नहीं हो सकता</string>
+    <string name="error_invalid_en">Invalid expression</string>
+    <string name="error_invalid_hi">अमान्य गणना</string>
+    <string name="error_domain_en">Math domain error</string>
+    <string name="error_domain_hi">गणितीय त्रुटि</string>
+
+    <!-- Key content descriptions -->
+    <string name="cd_key_clear">All Clear</string>
+    <string name="cd_key_backspace">Backspace</string>
+    <string name="cd_key_percent">Percent</string>
+    <string name="cd_key_divide">Divide</string>
+    <string name="cd_key_multiply">Multiply</string>
+    <string name="cd_key_subtract">Subtract</string>
+    <string name="cd_key_add">Add</string>
+    <string name="cd_key_equals">Equals</string>
+    <string name="cd_key_decimal">Decimal point</string>
+    <string name="cd_key_double_zero">Double zero</string>
+    <string name="cd_key_inv">Inverse functions</string>
+    <string name="cd_key_open_paren">Open bracket</string>
+    <string name="cd_key_close_paren">Close bracket</string>
+    <string name="cd_key_delete_entry">Delete history entry</string>
+
+    <!-- History tab -->
+    <string name="history_title_en">History</string>
+    <string name="history_title_hi">इतिहास</string>
+    <string name="history_clear_all_en">Clear all</string>
+    <string name="history_clear_all_hi">सभी हटाएं</string>
+    <string name="history_empty_title_en">No calculations yet</string>
+    <string name="history_empty_title_hi">अभी कोई इतिहास नहीं है</string>
+    <string name="history_empty_desc_en">Completed calculations will be saved here by date. Tap any entry to reuse it.</string>
+    <string name="history_empty_desc_hi">पूर्ण की गई गणनाएँ यहाँ दिनांक के अनुसार सहेजी जाएँगी। पुनः उपयोग करने के लिए किसी भी प्रविष्टि पर टैप करें।</string>
+    <string name="history_tap_reuse_en">Tap an entry to reuse</string>
+    <string name="history_tap_reuse_hi">पुनः उपयोग के लिए टैप करें</string>
+    <string name="history_today_en">Today</string>
+    <string name="history_today_hi">आज</string>
+    <string name="history_yesterday_en">Yesterday</string>
+    <string name="history_yesterday_hi">कल</string>
+    <string name="history_clear_confirm_title_en">Clear calculation history?</string>
+    <string name="history_clear_confirm_title_hi">क्या सारा इतिहास हटाएं?</string>
+    <string name="history_clear_confirm_msg_en">This will permanently remove all saved calculations from this device.</string>
+    <string name="history_clear_confirm_msg_hi">यह इस डिवाइस से सभी सहेजी गई गणनाओं को स्थायी रूप से हटा देगा।</string>
+    <string name="cancel_en">Cancel</string>
+    <string name="cancel_hi">रद्द करें</string>
+
+    <!-- Tools tab & Converters -->
+    <string name="tools_search_hint_en">Search converters or units…</string>
+    <string name="tools_search_hint_hi">कनवर्टर या इकाई खोजें…</string>
+    <string name="tools_recent_en">Recent tools</string>
+    <string name="tools_recent_hi">हाल के टूल्स</string>
+    <string name="tools_categories_en">All tools</string>
+    <string name="tools_categories_hi">सभी टूल्स</string>
+    <string name="tools_no_results_en">No matching tools found</string>
+    <string name="tools_no_results_hi">कोई मेल खाने वाला टूल नहीं मिला</string>
+    <string name="tools_from_en">From</string>
+    <string name="tools_from_hi">से</string>
+    <string name="tools_to_en">To</string>
+    <string name="tools_to_hi">में</string>
+    <string name="tools_live_result_en">Live result</string>
+    <string name="tools_live_result_hi">परिणाम</string>
+    <string name="tools_formula_en">Formula</string>
+    <string name="tools_formula_hi">सूत्र</string>
+    <string name="tools_back_en">Back to Tools</string>
+    <string name="tools_back_hi">टूल्स पर लौटें</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_swap_units">Swap units</string>
+    <string name="cd_favorite_tool">Toggle favorite</string>
+    <string name="cd_clear_search">Clear search</string>
+
+    <!-- Tip Calculator -->
+    <string name="tip_bill_label_en">Bill amount</string>
+    <string name="tip_bill_label_hi">बिल राशि</string>
+    <string name="tip_percent_label_en">Tip %</string>
+    <string name="tip_percent_label_hi">टिप %</string>
+    <string name="tip_people_label_en">People</string>
+    <string name="tip_people_label_hi">लोगों की संख्या</string>
+    <string name="tip_per_person_en">Per person</string>
+    <string name="tip_per_person_hi">प्रति व्यक्ति</string>
+    <string name="tip_total_tip_en">Tip amount</string>
+    <string name="tip_total_tip_hi">टिप राशि</string>
+    <string name="tip_total_bill_en">Total bill</string>
+    <string name="tip_total_bill_hi">कुल बिल</string>
+    <string name="cd_decrease_people">Decrease people</string>
+    <string name="cd_increase_people">Increase people</string>
+
+    <!-- Bhumi Naap -->
+    <string name="bhumi_state_label_en">State</string>
+    <string name="bhumi_state_label_hi">राज्य</string>
+    <string name="bhumi_district_label_en">District (Optional)</string>
+    <string name="bhumi_district_label_hi">ज़िला (वैकल्पिक)</string>
+    <string name="bhumi_district_default_en">State Default (All Districts)</string>
+    <string name="bhumi_district_default_hi">राज्य मानक (सभी ज़िले)</string>
+    <string name="bhumi_based_on_prefix_en">This measurement is based on</string>
+    <string name="bhumi_based_on_prefix_hi">यह माप आधारित है:</string>
+    <string name="bhumi_source_label_en">Source</string>
+    <string name="bhumi_source_label_hi">स्रोत</string>
+    <string name="bhumi_source_missing_en">Source missing — please confirm locally</string>
+    <string name="bhumi_source_missing_hi">स्रोत उपलब्ध नहीं — कृपया स्थानीय स्तर पर पुष्टि करें</string>
+    <string name="bhumi_disclaimer_title_en">Legal Disclaimer</string>
+    <string name="bhumi_disclaimer_title_hi">कानूनी अस्वीकरण</string>
+    <string name="bhumi_disclaimer_body_en">Traditional land units vary across tehsils and villages. Please confirm exact measurements with your local revenue office (Patwari / Lekhpal / Tehsil) before legal or official use.</string>
+    <string name="bhumi_disclaimer_body_hi">पारंपरिक भूमि इकाइयाँ तहसील और गाँव के अनुसार भिन्न हो सकती हैं। कानूनी या आधिकारिक उपयोग से पहले कृपया स्थानीय राजस्व कार्यालय (पटवारी / लेखपाल / तहसील) से सटीक माप की पुष्टि अवश्य करें।</string>
+    <string name="bhumi_report_btn_en">Report wrong value</string>
+    <string name="bhumi_report_btn_hi">गलत मान की रिपोर्ट करें</string>
+    <string name="bhumi_report_dialog_title_en">Report Wrong Value (Offline)</string>
+    <string name="bhumi_report_dialog_title_hi">गलत मान की रिपोर्ट (ऑफ़लाइन)</string>
+    <string name="bhumi_report_hint_en">Expected value or local note (e.g. 1 Bigha = 27,225 sq ft)</string>
+    <string name="bhumi_report_hint_hi">अपेक्षित मान या स्थानीय टिप्पणी (जैसे 1 बीघा = 27,225 वर्ग फ़ुट)</string>
+    <string name="bhumi_report_save_en">Save Offline</string>
+    <string name="bhumi_report_save_hi">ऑफ़लाइन सहेजें</string>
+    <string name="bhumi_report_saved_en">Report saved offline</string>
+    <string name="bhumi_report_saved_hi">रिपोर्ट ऑफ़लाइन सहेजी गई</string>
+    <string name="bhumi_saved_reports_count_en">Saved offline reports</string>
+    <string name="bhumi_saved_reports_count_hi">सहेजी गई ऑफ़लाइन रिपोर्ट</string>
+    <!-- Business Tools -->
+    <string name="business_quick_access_en">Business quick access</string>
+    <string name="business_quick_access_hi">व्यापार त्वरित टूल्स</string>
+    <string name="biz_gst_title_en">GST Calculator</string>
+    <string name="biz_gst_title_hi">जीएसटी कैलकुलेटर</string>
+    <string name="biz_gst_sub_en">Add/remove, CGST &amp; SGST</string>
+    <string name="biz_gst_sub_hi">जोड़ें/हटाएं, CGST व SGST</string>
+    <string name="biz_gst_add_en">Add GST</string>
+    <string name="biz_gst_add_hi">जीएसटी जोड़ें</string>
+    <string name="biz_gst_remove_en">Remove GST</string>
+    <string name="biz_gst_remove_hi">जीएसटी हटाएं</string>
+    <string name="biz_gst_amount_en">Amount</string>
+    <string name="biz_gst_amount_hi">राशि</string>
+    <string name="biz_gst_rate_en">GST Rate %</string>
+    <string name="biz_gst_rate_hi">जीएसटी दर %</string>
+    <string name="biz_gst_net_en">Net Amount</string>
+    <string name="biz_gst_net_hi">मूल राशि</string>
+    <string name="biz_gst_total_gst_en">Total GST</string>
+    <string name="biz_gst_total_gst_hi">कुल जीएसटी</string>
+    <string name="biz_gst_total_amount_en">Total Amount</string>
+    <string name="biz_gst_total_amount_hi">कुल राशि</string>
+
+    <string name="biz_pl_title_en">Profit / Loss</string>
+    <string name="biz_pl_title_hi">लाभ / हानि</string>
+    <string name="biz_pl_sub_en">Margin &amp; Markup %</string>
+    <string name="biz_pl_sub_hi">मार्जिन और मार्कअप %</string>
+    <string name="biz_pl_cp_en">Cost Price (CP)</string>
+    <string name="biz_pl_cp_hi">लागत मूल्य (CP)</string>
+    <string name="biz_pl_sp_en">Selling Price (SP)</string>
+    <string name="biz_pl_sp_hi">विक्रय मूल्य (SP)</string>
+    <string name="biz_pl_profit_en">Profit</string>
+    <string name="biz_pl_profit_hi">लाभ</string>
+    <string name="biz_pl_loss_en">Loss</string>
+    <string name="biz_pl_loss_hi">हानि</string>
+    <string name="biz_pl_breakeven_en">Break-even</string>
+    <string name="biz_pl_breakeven_hi">न लाभ न हानि</string>
+    <string name="biz_pl_margin_en">Margin %</string>
+    <string name="biz_pl_margin_hi">मार्जिन %</string>
+    <string name="biz_pl_markup_en">Markup %</string>
+    <string name="biz_pl_markup_hi">मार्कअप %</string>
+
+    <string name="biz_discount_title_en">Discount</string>
+    <string name="biz_discount_title_hi">छूट (डिस्काउंट)</string>
+    <string name="biz_discount_sub_en">Final price &amp; savings</string>
+    <string name="biz_discount_sub_hi">अंतिम मूल्य और बचत</string>
+    <string name="biz_discount_price_en">Original Price</string>
+    <string name="biz_discount_price_hi">मूल कीमत</string>
+    <string name="biz_discount_rate_en">Discount %</string>
+    <string name="biz_discount_rate_hi">छूट %</string>
+    <string name="biz_discount_final_en">Final Price</string>
+    <string name="biz_discount_final_hi">अंतिम कीमत</string>
+    <string name="biz_discount_saved_en">You Save</string>
+    <string name="biz_discount_saved_hi">आपकी बचत</string>
+
+    <string name="biz_pct_title_en">Percentage</string>
+    <string name="biz_pct_title_hi">प्रतिशत</string>
+    <string name="biz_pct_sub_en" formatted="false">X% of Y &amp; % change</string>
+    <string name="biz_pct_sub_hi" formatted="false">X% का Y और % बदलाव</string>
+    <string name="biz_pct_x_of_y_en">X% of Y</string>
+    <string name="biz_pct_x_of_y_hi">Y का X%</string>
+    <string name="biz_pct_change_en">% Change</string>
+    <string name="biz_pct_change_hi">% बदलाव</string>
+    <string name="biz_pct_x_en">Percent (X %)</string>
+    <string name="biz_pct_x_hi">प्रतिशत (X %)</string>
+    <string name="biz_pct_y_en">Value (Y)</string>
+    <string name="biz_pct_y_hi">मान (Y)</string>
+    <string name="biz_pct_old_en">Initial Value</string>
+    <string name="biz_pct_old_hi">प्रारंभिक मान</string>
+    <string name="biz_pct_new_en">Final Value</string>
+    <string name="biz_pct_new_hi">अंतिम मान</string>
+    <string name="biz_pct_increase_en">Increase</string>
+    <string name="biz_pct_increase_hi">वृद्धि</string>
+    <string name="biz_pct_decrease_en">Decrease</string>
+    <string name="biz_pct_decrease_hi">कमी</string>
+
+    <string name="biz_emi_title_en">EMI Calculator</string>
+    <string name="biz_emi_title_hi">ईएमआई कैलकुलेटर</string>
+    <string name="biz_emi_sub_en">Monthly schedule</string>
+    <string name="biz_emi_sub_hi">मासिक किस्त तालिका</string>
+    <string name="biz_emi_principal_en">Loan Amount</string>
+    <string name="biz_emi_principal_hi">ऋण राशि</string>
+    <string name="biz_emi_rate_en">Interest Rate (% p.a.)</string>
+    <string name="biz_emi_rate_hi">ब्याज दर (% वार्षिक)</string>
+    <string name="biz_emi_tenure_en">Tenure</string>
+    <string name="biz_emi_tenure_hi">अवधि</string>
+    <string name="biz_emi_months_en">Months</string>
+    <string name="biz_emi_months_hi">महीने</string>
+    <string name="biz_emi_years_en">Years</string>
+    <string name="biz_emi_years_hi">वर्ष</string>
+    <string name="biz_emi_monthly_en">Monthly EMI</string>
+    <string name="biz_emi_monthly_hi">मासिक ईएमआई</string>
+    <string name="biz_emi_total_interest_en">Total Interest</string>
+    <string name="biz_emi_total_interest_hi">कुल ब्याज</string>
+    <string name="biz_emi_total_payment_en">Total Payment</string>
+    <string name="biz_emi_total_payment_hi">कुल भुगतान</string>
+    <string name="biz_emi_schedule_en">Monthly Amortization Table</string>
+    <string name="biz_emi_schedule_hi">मासिक किस्त विवरण</string>
+    <string name="biz_emi_col_mo_en">Mo</string>
+    <string name="biz_emi_col_mo_hi">माह</string>
+    <string name="biz_emi_col_prin_en">Principal</string>
+    <string name="biz_emi_col_prin_hi">मूलधन</string>
+    <string name="biz_emi_col_int_en">Interest</string>
+    <string name="biz_emi_col_int_hi">ब्याज</string>
+    <string name="biz_emi_col_bal_en">Balance</string>
+    <string name="biz_emi_col_bal_hi">शेष</string>
+
+    <string name="biz_int_title_en">Interest</string>
+    <string name="biz_int_title_hi">ब्याज कैलकुलेटर</string>
+    <string name="biz_int_sub_en">Simple &amp; Compound</string>
+    <string name="biz_int_sub_hi">साधारण व चक्रवृद्धि</string>
+    <string name="biz_int_simple_en">Simple</string>
+    <string name="biz_int_simple_hi">साधारण</string>
+    <string name="biz_int_compound_en">Compound</string>
+    <string name="biz_int_compound_hi">चक्रवृद्धि</string>
+    <string name="biz_int_years_en">Time (Years)</string>
+    <string name="biz_int_years_hi">समय (वर्ष)</string>
+    <string name="biz_int_freq_en">Compounding</string>
+    <string name="biz_int_freq_hi">संयोजन अवधि</string>
+    <string name="biz_int_earned_en">Interest Earned</string>
+    <string name="biz_int_earned_hi">अर्जित ब्याज</string>
+    <string name="biz_gst_cgst_en">CGST (50%)</string>
+    <string name="biz_gst_cgst_hi">सीजीएसटी (50%)</string>
+    <string name="biz_gst_sgst_en">SGST (50%)</string>
+    <string name="biz_gst_sgst_hi">एसजीएसटी (50%)</string>
+    <string name="biz_freq_yearly_en">Yearly (1×)</string>
+    <string name="biz_freq_yearly_hi">वार्षिक (1×)</string>
+    <string name="biz_freq_half_yearly_en">Half-Yearly (2×)</string>
+    <string name="biz_freq_half_yearly_hi">अर्धवार्षिक (2×)</string>
+    <string name="biz_freq_quarterly_en">Quarterly (4×)</string>
+    <string name="biz_freq_quarterly_hi">तिमाही (4×)</string>
+    <string name="biz_freq_monthly_en">Monthly (12×)</string>
+    <string name="biz_freq_monthly_hi">मासिक (12×)</string>
+
+    <!-- Business Validation Errors -->
+    <string name="biz_err_empty_en">Input fields cannot be empty.</string>
+    <string name="biz_err_empty_hi">कृपया सभी फ़ील्ड भरें (खाली न छोड़ें)।</string>
+    <string name="biz_err_negative_en">Negative values are not allowed.</string>
+    <string name="biz_err_negative_hi">ऋणात्मक मान की अनुमति नहीं है।</string>
+    <string name="biz_err_positive_en">Value must be greater than zero.</string>
+    <string name="biz_err_positive_hi">मान शून्य से अधिक होना चाहिए।</string>
+    <string name="biz_err_div_zero_en">Value cannot be zero (division by zero).</string>
+    <string name="biz_err_div_zero_hi">मान शून्य नहीं हो सकता (शून्य से भाग)।</string>
+    <string name="biz_err_discount_100_en">Discount cannot exceed 100%.</string>
+    <string name="biz_err_discount_100_hi">छूट 100% से अधिक नहीं हो सकती।</string>
+    <string name="biz_err_invalid_en">Please enter a valid number.</string>
+    <string name="biz_err_invalid_hi">कृपया एक मान्य संख्या दर्ज करें।</string>
+
+    <!-- Settings & About -->
+    <string name="settings_title_en">Settings</string>
+    <string name="settings_title_hi">सेटिंग्स</string>
+    <string name="settings_section_look_en">Look</string>
+    <string name="settings_section_look_hi">दिखावट</string>
+    <string name="settings_section_calculator_en">Calculator</string>
+    <string name="settings_section_calculator_hi">कैलकुलेटर</string>
+    <string name="settings_section_land_en">Land (Bhumi Naap)</string>
+    <string name="settings_section_land_hi">भूमि नाप</string>
+    <string name="settings_section_data_en">Data</string>
+    <string name="settings_section_data_hi">डेटा</string>
+    <string name="settings_section_about_en">About</string>
+    <string name="settings_section_about_hi">ऐप के बारे में</string>
+
+    <string name="settings_theme_en">Theme</string>
+    <string name="settings_theme_hi">थीम</string>
+    <string name="settings_theme_light_en">Light</string>
+    <string name="settings_theme_light_hi">लाइट</string>
+    <string name="settings_theme_dark_en">Dark</string>
+    <string name="settings_theme_dark_hi">डार्क</string>
+    <string name="settings_theme_system_en">System</string>
+    <string name="settings_theme_system_hi">सिस्टम</string>
+
+    <string name="settings_language_en">Language</string>
+    <string name="settings_language_hi">भाषा</string>
+    <string name="settings_lang_english_en">English</string>
+    <string name="settings_lang_english_hi">अंग्रेज़ी</string>
+    <string name="settings_lang_hindi_en">Hindi</string>
+    <string name="settings_lang_hindi_hi">हिंदी</string>
+
+    <string name="settings_decimal_en">Decimal Places</string>
+    <string name="settings_decimal_hi">दशमलव स्थान</string>
+    <string name="settings_decimal_auto_en">Auto</string>
+    <string name="settings_decimal_auto_hi">ऑटो</string>
+    <string name="settings_angle_en">Angle Mode</string>
+    <string name="settings_angle_hi">कोण मोड</string>
+    <string name="settings_vibration_en">Key Vibration</string>
+    <string name="settings_vibration_hi">कीपैड कंपन</string>
+    <string name="settings_vibration_sub_en">Haptic pulse on button press</string>
+    <string name="settings_vibration_sub_hi">बटन दबाने पर हल्का कंपन</string>
+    <string name="settings_sound_en">Key Sound</string>
+    <string name="settings_sound_hi">कीपैड ध्वनि</string>
+    <string name="settings_sound_sub_en">Subtle click sound on key tap</string>
+    <string name="settings_sound_sub_hi">बटन दबाने पर हल्की क्लिक आवाज़</string>
+
+    <string name="settings_default_state_en">Default State</string>
+    <string name="settings_default_state_hi">डिफ़ॉल्ट राज्य</string>
+    <string name="settings_default_district_en">Default District</string>
+    <string name="settings_default_district_hi">डिफ़ॉल्ट ज़िला</string>
+
+    <string name="settings_save_history_en">Save History</string>
+    <string name="settings_save_history_hi">इतिहास सहेजें</string>
+    <string name="settings_save_history_sub_en">Store completed calculations locally</string>
+    <string name="settings_save_history_sub_hi">पूर्ण गणनाएँ डिवाइस पर सहेजें</string>
+    <string name="settings_clear_history_en">Clear History</string>
+    <string name="settings_clear_history_hi">इतिहास साफ़ करें</string>
+    <string name="settings_clear_history_count_en">%1$d saved entries</string>
+    <string name="settings_clear_history_count_hi">%1$d सहेजी गई गणनाएँ</string>
+    <string name="settings_clear_history_empty_en">No saved entries</string>
+    <string name="settings_clear_history_empty_hi">कोई सहेजी गई गणना नहीं</string>
+
+    <string name="settings_version_en">Version</string>
+    <string name="settings_version_hi">संस्करण</string>
+    <string name="settings_offline_badge_en">100% Offline Ready</string>
+    <string name="settings_offline_badge_hi">100% ऑफ़लाइन तैयार</string>
+    <string name="settings_feedback_en">Feedback</string>
+    <string name="settings_feedback_hi">फ़ीडबैक</string>
+    <string name="settings_feedback_sub_en">Share suggestions or report an issue</string>
+    <string name="settings_feedback_sub_hi">सुझाव भेजें या समस्या की रिपोर्ट करें</string>
+    <string name="settings_feedback_hint_en">Write your feedback or suggestion…</string>
+    <string name="settings_feedback_hint_hi">अपना फ़ीडबैक या सुझाव लिखें…</string>
+    <string name="settings_feedback_save_en">Save Offline</string>
+    <string name="settings_feedback_save_hi">ऑफ़लाइन सहेजें</string>
+    <string name="settings_feedback_email_en">Email</string>
+    <string name="settings_feedback_email_hi">ईमेल</string>
+    <string name="settings_feedback_saved_en">Feedback saved offline. Thank you!</string>
+    <string name="settings_feedback_saved_hi">फ़ीडबैक ऑफ़लाइन सहेजा गया। धन्यवाद!</string>
+
+    <string name="settings_privacy_en">Privacy Policy</string>
+    <string name="settings_privacy_hi">गोपनीयता नीति</string>
+    <string name="settings_privacy_sub_en">Offline-only, zero data collection</string>
+    <string name="settings_privacy_sub_hi">पूर्णतः ऑफ़लाइन, कोई डेटा संग्रह नहीं</string>
+    <string name="settings_privacy_body_en">Dhuran Calculator works 100% offline on your device. No personal information, calculations, land measurements, or analytics are uploaded or shared with any server. All calculation history, preferences, and offline reports remain stored privately on your phone and can be cleared anytime from Settings.</string>
+    <string name="settings_privacy_body_hi">धुरन कैलकुलेटर आपके डिवाइस पर 100% ऑफ़लाइन काम करता है। कोई भी व्यक्तिगत जानकारी, गणना, भूमि माप या एनालिटिक्स किसी सर्वर पर नहीं भेजा जाता है। आपका सारा गणना इतिहास, सेटिंग्स और ऑफ़लाइन रिपोर्ट केवल आपके फ़ोन में सुरक्षित रहती हैं और आप इन्हें सेटिंग्स से कभी भी हटा सकते हैं।</string>
+    <string name="close_en">Close</string>
+    <string name="close_hi">बंद करें</string>
+
+    <string name="placeholder_badge_en">Coming Soon</string>
+    <string name="placeholder_badge_hi">जल्द आ रहा है</string>
+    <string name="back_to_calculator_en">Back to Calculator</string>
+    <string name="back_to_calculator_hi">कैलकुलेटर पर लौटें</string>
+</resources>

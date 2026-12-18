@@ -1,0 +1,6 @@
+{
+  "name": "Dhuran Calculator",
+  "description": "Minimal bilingual (English/Hindi) calculator app with light/dark theme, physical keyboard support, and tap-to-copy results.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

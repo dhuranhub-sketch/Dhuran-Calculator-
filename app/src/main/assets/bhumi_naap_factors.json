@@ -1,0 +1,454 @@
+{
+  "version": 1,
+  "baseUnit": "sq_ft",
+  "units": [
+    { "id": "bigha", "symbol": "Bigha", "nameEn": "Bigha", "nameHi": "बीघा" },
+    { "id": "biswa", "symbol": "Biswa", "nameEn": "Biswa", "nameHi": "बिस्वा" },
+    { "id": "biswansi", "symbol": "Biswansi", "nameEn": "Biswansi", "nameHi": "बिस्वांसी" },
+    { "id": "katha", "symbol": "Katha", "nameEn": "Katha", "nameHi": "कट्ठा" },
+    { "id": "dhur", "symbol": "Dhur", "nameEn": "Dhur", "nameHi": "धुर" },
+    { "id": "kanal", "symbol": "Kanal", "nameEn": "Kanal", "nameHi": "कनाल" },
+    { "id": "marla", "symbol": "Marla", "nameEn": "Marla", "nameHi": "मरला" },
+    { "id": "killa", "symbol": "Killa", "nameEn": "Killa", "nameHi": "किल्ला" },
+    { "id": "vigha", "symbol": "Vigha", "nameEn": "Vigha", "nameHi": "वीघा" },
+    { "id": "guntha", "symbol": "Guntha", "nameEn": "Guntha", "nameHi": "गुंठा" },
+    { "id": "cent", "symbol": "Cent", "nameEn": "Cent", "nameHi": "सेंट" },
+    { "id": "decimal", "symbol": "Decimal", "nameEn": "Decimal", "nameHi": "डिसमिल" },
+    { "id": "acre", "symbol": "Acre", "nameEn": "Acre", "nameHi": "एकड़" },
+    { "id": "hectare", "symbol": "Hectare", "nameEn": "Hectare", "nameHi": "हेक्टेयर" },
+    { "id": "sq_ft", "symbol": "sq ft", "nameEn": "Square Foot", "nameHi": "वर्ग फ़ुट" },
+    { "id": "sq_m", "symbol": "sq m", "nameEn": "Square Metre", "nameHi": "वर्ग मीटर" }
+  ],
+  "states": [
+    {
+      "id": "bihar",
+      "nameEn": "Bihar",
+      "nameHi": "बिहार",
+      "defaultFrom": "katha",
+      "defaultTo": "sq_ft",
+      "source": "Bihar Revenue & Land Reforms Standard (5.5 Hath Laggi, 1 Bigha = 20 Katha = 27,225 sq ft)",
+      "factorsSqFt": {
+        "bigha": 27225.0,
+        "biswa": 1361.25,
+        "biswansi": 68.0625,
+        "katha": 1361.25,
+        "dhur": 68.0625,
+        "kanal": 5445.0,
+        "marla": 272.25,
+        "killa": 43560.0,
+        "vigha": 27225.0,
+        "guntha": 1089.0,
+        "cent": 435.6,
+        "decimal": 435.6,
+        "acre": 43560.0,
+        "hectare": 107639.104167,
+        "sq_ft": 1.0,
+        "sq_m": 10.7639104167
+      },
+      "districts": [
+        {
+          "id": "patna",
+          "nameEn": "Patna",
+          "nameHi": "पटना",
+          "source": "Patna District Revenue Convention (5.5 Hath Laggi, 1 Katha = 1,361.25 sq ft)",
+          "factorsSqFt": {
+            "bigha": 27225.0,
+            "biswa": 1361.25,
+            "biswansi": 68.0625,
+            "katha": 1361.25,
+            "dhur": 68.0625,
+            "vigha": 27225.0
+          }
+        },
+        {
+          "id": "muzaffarpur",
+          "nameEn": "Muzaffarpur",
+          "nameHi": "मुज़फ़्फ़रपुर",
+          "source": "Tirhut / Muzaffarpur Traditional 6.5 Hath Laggi (1 Katha = 1,901.25 sq ft)",
+          "factorsSqFt": {
+            "bigha": 38025.0,
+            "biswa": 1901.25,
+            "biswansi": 95.0625,
+            "katha": 1901.25,
+            "dhur": 95.0625,
+            "vigha": 38025.0
+          }
+        },
+        {
+          "id": "darbhanga",
+          "nameEn": "Darbhanga",
+          "nameHi": "दरभंगा",
+          "source": "Mithila / Darbhanga 6 Hath Laggi Convention (1 Katha = 1,620 sq ft)",
+          "factorsSqFt": {
+            "bigha": 32400.0,
+            "biswa": 1620.0,
+            "biswansi": 81.0,
+            "katha": 1620.0,
+            "dhur": 81.0,
+            "vigha": 32400.0
+          }
+        },
+        {
+          "id": "purnia",
+          "nameEn": "Purnia",
+          "nameHi": "पूर्णिया",
+          "source": "Kosi / Purnia 4 Hath Laggi Convention (1 Katha = 720 sq ft)",
+          "factorsSqFt": {
+            "bigha": 14400.0,
+            "biswa": 720.0,
+            "biswansi": 36.0,
+            "katha": 720.0,
+            "dhur": 36.0,
+            "vigha": 14400.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "uttar_pradesh",
+      "nameEn": "Uttar Pradesh",
+      "nameHi": "उत्तर प्रदेश",
+      "defaultFrom": "bigha",
+      "defaultTo": "biswa",
+      "source": "UP Board of Revenue Pucca Bigha Standard (1 Pucca Bigha = 20 Biswa = 27,225 sq ft)",
+      "factorsSqFt": {
+        "bigha": 27225.0,
+        "biswa": 1361.25,
+        "biswansi": 68.0625,
+        "katha": 1361.25,
+        "dhur": 68.0625,
+        "kanal": 5445.0,
+        "marla": 272.25,
+        "killa": 43560.0,
+        "vigha": 27225.0,
+        "guntha": 1089.0,
+        "cent": 435.6,
+        "decimal": 435.6,
+        "acre": 43560.0,
+        "hectare": 107639.104167,
+        "sq_ft": 1.0,
+        "sq_m": 10.7639104167
+      },
+      "districts": [
+        {
+          "id": "lucknow",
+          "nameEn": "Lucknow",
+          "nameHi": "लखनऊ",
+          "source": "Central UP / Lucknow Pucca Bigha Standard (1 Bigha = 27,225 sq ft)",
+          "factorsSqFt": {
+            "bigha": 27225.0,
+            "biswa": 1361.25,
+            "biswansi": 68.0625,
+            "vigha": 27225.0
+          }
+        },
+        {
+          "id": "agra",
+          "nameEn": "Agra",
+          "nameHi": "आगरा",
+          "source": "Western UP / Agra Kachcha Bigha Standard (1/3 Pucca Bigha = 9,075 sq ft)",
+          "factorsSqFt": {
+            "bigha": 9075.0,
+            "biswa": 453.75,
+            "biswansi": 22.6875,
+            "vigha": 9075.0
+          }
+        },
+        {
+          "id": "meerut",
+          "nameEn": "Meerut",
+          "nameHi": "मेरठ",
+          "source": "Meerut Division Kachcha Bigha Convention (1 Bigha = 8,100 sq ft / 900 sq yd)",
+          "factorsSqFt": {
+            "bigha": 8100.0,
+            "biswa": 405.0,
+            "biswansi": 20.25,
+            "vigha": 8100.0
+          }
+        },
+        {
+          "id": "varanasi",
+          "nameEn": "Varanasi",
+          "nameHi": "वाराणसी",
+          "source": "Purvanchal / Varanasi Revenue Standard (1 Bigha = 27,225 sq ft)",
+          "factorsSqFt": {
+            "bigha": 27225.0,
+            "biswa": 1361.25,
+            "biswansi": 68.0625,
+            "katha": 1361.25,
+            "dhur": 68.0625,
+            "vigha": 27225.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "rajasthan",
+      "nameEn": "Rajasthan",
+      "nameHi": "राजस्थान",
+      "defaultFrom": "bigha",
+      "defaultTo": "sq_ft",
+      "source": "Rajasthan Land Revenue Pucca Bigha Standard (165 ft x 165 ft = 27,225 sq ft)",
+      "factorsSqFt": {
+        "bigha": 27225.0,
+        "biswa": 1361.25,
+        "biswansi": 68.0625,
+        "katha": 1361.25,
+        "dhur": 68.0625,
+        "kanal": 5445.0,
+        "marla": 272.25,
+        "killa": 43560.0,
+        "vigha": 27225.0,
+        "guntha": 1089.0,
+        "cent": 435.6,
+        "decimal": 435.6,
+        "acre": 43560.0,
+        "hectare": 107639.104167,
+        "sq_ft": 1.0,
+        "sq_m": 10.7639104167
+      },
+      "districts": [
+        {
+          "id": "jaipur",
+          "nameEn": "Jaipur",
+          "nameHi": "जयपुर",
+          "source": "Jaipur Region Pucca Bigha Standard (1 Bigha = 27,225 sq ft)",
+          "factorsSqFt": {
+            "bigha": 27225.0,
+            "biswa": 1361.25,
+            "biswansi": 68.0625,
+            "vigha": 27225.0
+          }
+        },
+        {
+          "id": "jodhpur",
+          "nameEn": "Jodhpur",
+          "nameHi": "जोधपुर",
+          "source": "Marwar / Jodhpur Kachcha Bigha Standard (1 Bigha = 17,424 sq ft = 0.4 Acre)",
+          "factorsSqFt": {
+            "bigha": 17424.0,
+            "biswa": 871.2,
+            "biswansi": 43.56,
+            "vigha": 17424.0
+          }
+        },
+        {
+          "id": "udaipur",
+          "nameEn": "Udaipur",
+          "nameHi": "उदयपुर",
+          "source": "Mewar / Udaipur Kachcha Bigha Convention (1 Bigha = 17,424 sq ft)",
+          "factorsSqFt": {
+            "bigha": 17424.0,
+            "biswa": 871.2,
+            "biswansi": 43.56,
+            "vigha": 17424.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "madhya_pradesh",
+      "nameEn": "Madhya Pradesh",
+      "nameHi": "मध्य प्रदेश",
+      "defaultFrom": "bigha",
+      "defaultTo": "acre",
+      "source": "MP Land Revenue Code Standard (1 Bigha = 12,000 sq ft, 1 Biswa = 600 sq ft)",
+      "factorsSqFt": {
+        "bigha": 12000.0,
+        "biswa": 600.0,
+        "biswansi": 30.0,
+        "katha": 600.0,
+        "dhur": 30.0,
+        "kanal": 5445.0,
+        "marla": 272.25,
+        "killa": 43560.0,
+        "vigha": 12000.0,
+        "guntha": 1089.0,
+        "cent": 435.6,
+        "decimal": 435.6,
+        "acre": 43560.0,
+        "hectare": 107639.104167,
+        "sq_ft": 1.0,
+        "sq_m": 10.7639104167
+      },
+      "districts": [
+        {
+          "id": "bhopal",
+          "nameEn": "Bhopal",
+          "nameHi": "भोपाल",
+          "source": "Bhopal / Central MP Standard (1 Bigha = 12,000 sq ft)",
+          "factorsSqFt": {
+            "bigha": 12000.0,
+            "biswa": 600.0,
+            "biswansi": 30.0,
+            "vigha": 12000.0
+          }
+        },
+        {
+          "id": "indore",
+          "nameEn": "Indore",
+          "nameHi": "इंदौर",
+          "source": "Malwa / Indore Revenue Convention (1 Bigha = 12,000 sq ft)",
+          "factorsSqFt": {
+            "bigha": 12000.0,
+            "biswa": 600.0,
+            "biswansi": 30.0,
+            "vigha": 12000.0
+          }
+        },
+        {
+          "id": "gwalior",
+          "nameEn": "Gwalior",
+          "nameHi": "ग्वालियर",
+          "source": "Gwalior / Chambal Region Standard (1 Bigha = 22,500 sq ft = 2,500 sq yd)",
+          "factorsSqFt": {
+            "bigha": 22500.0,
+            "biswa": 1125.0,
+            "biswansi": 56.25,
+            "vigha": 22500.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "punjab",
+      "nameEn": "Punjab",
+      "nameHi": "पंजाब",
+      "defaultFrom": "kanal",
+      "defaultTo": "marla",
+      "source": "Punjab Revenue Manual (1 Killa = 1 Acre = 8 Kanal = 160 Marla; 1 Bigha = 10,890 sq ft)",
+      "factorsSqFt": {
+        "bigha": 10890.0,
+        "biswa": 544.5,
+        "biswansi": 27.225,
+        "katha": 544.5,
+        "dhur": 27.225,
+        "kanal": 5445.0,
+        "marla": 272.25,
+        "killa": 43560.0,
+        "vigha": 10890.0,
+        "guntha": 1089.0,
+        "cent": 435.6,
+        "decimal": 435.6,
+        "acre": 43560.0,
+        "hectare": 107639.104167,
+        "sq_ft": 1.0,
+        "sq_m": 10.7639104167
+      },
+      "districts": [
+        {
+          "id": "ludhiana",
+          "nameEn": "Ludhiana",
+          "nameHi": "लुधियाना",
+          "source": "Ludhiana Revenue Standard (1 Killa = 8 Kanal, 1 Kanal = 20 Marla = 5,445 sq ft)",
+          "factorsSqFt": {
+            "killa": 43560.0,
+            "kanal": 5445.0,
+            "marla": 272.25,
+            "bigha": 10890.0,
+            "biswa": 544.5,
+            "biswansi": 27.225
+          }
+        },
+        {
+          "id": "amritsar",
+          "nameEn": "Amritsar",
+          "nameHi": "अमृतसर",
+          "source": "Majha / Amritsar Revenue Standard (1 Kanal = 5,445 sq ft, 1 Marla = 272.25 sq ft)",
+          "factorsSqFt": {
+            "killa": 43560.0,
+            "kanal": 5445.0,
+            "marla": 272.25,
+            "bigha": 10890.0,
+            "biswa": 544.5,
+            "biswansi": 27.225
+          }
+        },
+        {
+          "id": "patiala",
+          "nameEn": "Patiala",
+          "nameHi": "पटियाला",
+          "source": "Patiala / Malwa Regional Convention (1 Bigha = 9,075 sq ft, 1 Kanal = 5,445 sq ft)",
+          "factorsSqFt": {
+            "killa": 43560.0,
+            "kanal": 5445.0,
+            "marla": 272.25,
+            "bigha": 9075.0,
+            "biswa": 453.75,
+            "biswansi": 22.6875
+          }
+        }
+      ]
+    },
+    {
+      "id": "haryana",
+      "nameEn": "Haryana",
+      "nameHi": "हरियाणा",
+      "defaultFrom": "killa",
+      "defaultTo": "kanal",
+      "source": "Haryana Land Records Standard (1 Killa = 1 Acre = 8 Kanal, 1 Kanal = 20 Marla)",
+      "factorsSqFt": {
+        "bigha": 10890.0,
+        "biswa": 544.5,
+        "biswansi": 27.225,
+        "katha": 544.5,
+        "dhur": 27.225,
+        "kanal": 5445.0,
+        "marla": 272.25,
+        "killa": 43560.0,
+        "vigha": 10890.0,
+        "guntha": 1089.0,
+        "cent": 435.6,
+        "decimal": 435.6,
+        "acre": 43560.0,
+        "hectare": 107639.104167,
+        "sq_ft": 1.0,
+        "sq_m": 10.7639104167
+      },
+      "districts": [
+        {
+          "id": "karnal",
+          "nameEn": "Karnal",
+          "nameHi": "करनाल",
+          "source": "Karnal / GT Belt Revenue Standard (1 Bigha = 10,890 sq ft, 1 Kanal = 5,445 sq ft)",
+          "factorsSqFt": {
+            "killa": 43560.0,
+            "kanal": 5445.0,
+            "marla": 272.25,
+            "bigha": 10890.0,
+            "biswa": 544.5,
+            "biswansi": 27.225
+          }
+        },
+        {
+          "id": "gurugram",
+          "nameEn": "Gurugram",
+          "nameHi": "गुरुग्राम",
+          "source": "Gurugram / NCR Pucca Bigha Convention (1 Bigha = 27,225 sq ft, 1 Killa = 43,560 sq ft)",
+          "factorsSqFt": {
+            "killa": 43560.0,
+            "kanal": 5445.0,
+            "marla": 272.25,
+            "bigha": 27225.0,
+            "biswa": 1361.25,
+            "biswansi": 68.0625
+          }
+        },
+        {
+          "id": "hisar",
+          "nameEn": "Hisar",
+          "nameHi": "हिसार",
+          "source": "Hisar / Western Haryana Pucca Bigha Standard (1 Bigha = 27,225 sq ft, 1 Killa = 1 Acre)",
+          "factorsSqFt": {
+            "killa": 43560.0,
+            "kanal": 5445.0,
+            "marla": 272.25,
+            "bigha": 27225.0,
+            "biswa": 1361.25,
+            "biswansi": 68.0625
+          }
+        }
+      ]
+    }
+  ]
+}
